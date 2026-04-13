@@ -1,0 +1,11 @@
+hai :33
+
+everything in info.js is made with the 2swap solver database: https://2swap.github.io/WeakC4/
+everything else is made by me, (pretty messily and badly since this is a pretty small website)
+
+
+# # # TODO
+- Make a better difficulty system (data.ss can probably have a slightly better difficulty measure. things solvable in 1 or 2 usually have less markings than ones with more.)
+- Add a tracker for how many puzzles are solved by letting the user mark a puzzle as solved. Then add some info about puzzles solved/hardest puzzles/etc.
+- Add solutions! Or a bot you can play against. This shouldn't be too hard to do since the solutions are basically right there in the code.
+- Link to the 2swap website with the correct move? so you can explore it.

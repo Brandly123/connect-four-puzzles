@@ -1,0 +1,145 @@
+<!--
+hai :33
+(this is my first time using an HTML comment lol)
+
+everything in info.js is made with the 2swap solver database: hhttps://2swap.github.io/WeakC4/
+everything else is made by me, (pretty messily and badly since this is a pretty small website)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="info.js"></script>
+    <script src="index.js" defer ></script>
+
+    <style>
+        body {
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        td {
+            width: 60px;
+            height: 60px;
+            background-color: lightgray;
+            border: 2px solid #ffffff;
+        }
+
+        .red td {
+            background-color: rgb(238, 211, 211);
+        }
+        .blue td {
+            background-color: rgb(207, 212, 235);
+        }
+        div {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        label {
+            font-weight: bold;
+        }
+        input {
+            width: 60px;
+        }
+        button {
+            padding: 5px 10px;
+            background-color: #4c86e3;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3a6bc8;
+        }
+    </style>
+</head>
+<body>
+    <h2>Connect 4 Puzzles</h2>
+    <p>
+        Difficulties range from 0.75 to 25, with 1 being the easiest and 25 being the hardest. The difficulty is based on the number of moves to reach a point where it is solvable with pure claimeven, and also slightly based on the number of pieces.<br>
+        <br>You can figure out how many moves until pure claimeven by just rounding the difficulty up.
+        <br>Even difficulty 1 puzzles can be pretty tricky. Past around difficulty 8 are just openers and basically impossible without memorization, with higher ones needing even more memorizing.
+        <br><br>You can load a random puzzle within a difficulty range, or you can load a specific puzzle by its number. There are <strong>8651</strong> in total, in no particular order.<br>
+        <br>This project is pretty much complete. There is a list of todo in the code if anyone wants to contribute. (this is open source!)<br>
+        <br> This project would not have been possible without <a href="https://2swap.github.io/WeakC4/">2swap's solver</a>
+    </p>
+    <table>
+        <tr class="blue">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="red">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="blue">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="red">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="blue">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr class="red">
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+    <br><br><br>
+    <div>
+        <label>Min Difficulty: <input type="number" id="minDiff" value="1" min="0.75" step="0.01"></label>
+        <label>Max Difficulty: <input type="number" id="maxDiff" value="2" min="0.75" step="0.01"></label>
+        <button id="reroll">Load Random Puzzle</button>
+    </div>
+    <br>OR<br><br>
+    <div>
+        <label>Puzzle Number: <input type="number" id="puzzleNum" min="1" max="8651" value="1"></label>
+        <button id="loadPuzzle">Load Puzzle</button>
+    </div>
+    <div id="difficultyDisplay">Difficulty: </div>
+</body>
+</html>
